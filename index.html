@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company Records Search</title>
+  <meta name="description" content="Search 600 sample companies by name, old name or company number.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Company Records Search</h1>
+    <p>Sample data<span id="total"></span></p>
+  </header>
+
+  <main>
+    <form id="search-form" role="search">
+      <label for="query">Name, old name or company number</label>
+      <div class="search-row">
+        <input id="query" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <button type="button" id="clear" class="button">Clear</button>
+      </div>
+
+      <div class="examples">
+        <span>Try:</span>
+        <ul>
+          <li><button type="button" class="link" data-example>Mantahn Logistics</button> (misspelt)</li>
+          <li><button type="button" class="link" data-example>Everline Foods</button> (old name)</li>
+          <li><button type="button" class="link" data-example>U80635KL2019PTC169733</button> (number)</li>
+        </ul>
+      </div>
+
+      <div class="filters">
+        <label>State <select id="state"><option value="">All states</option></select></label>
+        <label>Status <select id="status"><option value="">All statuses</option></select></label>
+        <button type="button" id="clear-filters" class="button" hidden>Clear filters</button>
+      </div>
+    </form>
+
+    <div class="summary">
+      <p id="count" role="status">Loading the company list…</p>
+      <div class="downloads">
+        <button type="button" id="download-results" class="button" hidden></button>
+        <a id="download-all" class="button" href="data/companies.csv" download="companies-all.csv" hidden></a>
+      </div>
+    </div>
+    <div id="messages"></div>
+    <ol id="results" class="results"></ol>
+    <button type="button" id="more" class="button more" hidden></button>
+    <noscript><p class="message">This page needs JavaScript to search. You can still <a href="data/companies.csv">download the company list</a>.</p></noscript>
+  </main>
+</body>
+</html>

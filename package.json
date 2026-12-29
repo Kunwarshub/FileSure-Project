@@ -1,0 +1,13 @@
+{
+  "name": "company-search",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node serve.js",
+    "test:page": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
