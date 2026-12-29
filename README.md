@@ -7,7 +7,7 @@ Search 600 sample companies by name, old name or company number. Built for check
 - Filters by state and status, and says when a filter is hiding a match.
 - Downloads the results, or all 600 companies, as CSV.
 
-It is plain HTML, CSS and JavaScript with no build step. Built with Claude Code; the full conversations are in [ai-chats](ai-chats/).
+It is plain HTML, CSS and JavaScript with no build step. Built with Claude Code; every message and reply up to publishing is in [ai-chats](ai-chats/).
 
 ## Run and test
 
